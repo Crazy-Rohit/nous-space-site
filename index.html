@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>nous space — Just between us.</title>
-  <meta name="description" content="nous space is a private, calm messenger and circle feed for people who know each other. End-to-end encrypted, no ads, no algorithms. Download for Android and Windows, or use it in your browser." />
+  <title>nous space — Just between us. 💎</title>
+  <meta name="description" content="nous space is a private, calm messenger for your close circle. End-to-end encrypted, no ads, no algorithms. Download for Android and Windows, or use it in your browser." />
   <meta name="theme-color" content="#000000" />
   <meta property="og:title" content="nous space — Just between us." />
   <meta property="og:description" content="A private, calm messenger for your close circle. End-to-end encrypted. Zero ads. Zero algorithms." />
@@ -27,310 +27,137 @@
   </script>
 </head>
 <body>
-  <!-- Icon sprite -->
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-    <defs>
-      <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="10.5" width="16" height="10" rx="2.5"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></symbol>
-      <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.7 7.1L4 20.5l1.4-4.7A8 8 0 1 1 21 12z"/></symbol>
-      <symbol id="i-story" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" stroke-dasharray="3 2.4"/><circle cx="12" cy="12" r="4"/></symbol>
-      <symbol id="i-feed" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="6" rx="2"/><rect x="4" y="14" width="16" height="6" rx="2"/></symbol>
-      <symbol id="i-pin" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></symbol>
-      <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></symbol>
-      <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
-      <symbol id="i-save" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></symbol>
-      <symbol id="i-free" viewBox="0 0 24 24"><path d="M12 21s-7-4.6-7-10.2A4 4 0 0 1 12 8a4 4 0 0 1 7 2.8C19 16.4 12 21 12 21z"/></symbol>
-      <symbol id="i-android" viewBox="0 0 24 24"><path d="M7 9h10v8a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1V9z"/><path d="M7 9a5 5 0 0 1 10 0"/><path d="M9 4.5 10 6M15 4.5 14 6M4 11v4M20 11v4M10 18v3M14 18v3"/></symbol>
-      <symbol id="i-win" viewBox="0 0 24 24"><path d="M3 5.5 11 4.4v7H3zM13 4.1 21 3v8.4h-8zM3 12.6h8v7l-8-1.1zM13 12.6h8V21l-8-1.1z"/></symbol>
-      <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol>
-      <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
-      <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></symbol>
-      <symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></symbol>
-      <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18a4.5 4.5 0 0 1-.6-8.96A6 6 0 0 1 18 9.5 4.25 4.25 0 0 1 17.5 18z"/></symbol>
-    </defs>
-  </svg>
-
-  <header class="nav-wrap">
-    <div class="nav">
-      <a class="brand" href="#top" aria-label="nous space home">
-        <img class="logo logo-dark" src="assets/logo-dark.webp" alt="" width="30" height="30" />
-        <img class="logo logo-light" src="assets/logo-light.webp" alt="" width="30" height="30" />
-        <span>nous space</span>
-      </a>
-      <nav class="links" aria-label="Sections">
-        <a href="#features">Features</a>
-        <a href="#privacy">Privacy</a>
-        <a href="#download">Download</a>
-        <a href="#help">Help</a>
-      </nav>
-      <button class="theme-btn" id="themeBtn" type="button" aria-label="Switch theme">
-        <svg class="ic i-sun" width="18" height="18"><use href="#i-sun"/></svg>
-        <svg class="ic i-moon" width="18" height="18"><use href="#i-moon"/></svg>
-      </button>
-      <a class="btn primary sm nav-cta" href="#download">Get the app</a>
-    </div>
+  <header class="nav">
+    <a class="brand" href="#top" aria-label="nous space home">
+      <img class="logo logo-dark" src="assets/logo-dark.webp" alt="" width="30" height="30" />
+      <img class="logo logo-light" src="assets/logo-light.webp" alt="" width="30" height="30" />
+      <span>nous space</span>
+    </a>
+    <button class="theme-btn" id="themeBtn" type="button" aria-label="Switch theme">
+      <span class="e-sun" aria-hidden="true">☀️</span><span class="e-moon" aria-hidden="true">🌙</span>
+    </button>
   </header>
 
   <main id="top">
     <!-- Hero -->
     <section class="hero">
-      <div class="orb orb-a" aria-hidden="true"></div>
-      <div class="orb orb-b" aria-hidden="true"></div>
-      <div class="grid-bg" aria-hidden="true"></div>
+      <div class="crystals" aria-hidden="true">
+        <i class="gem" style="--x:9%;  --y:14%; --s:30; --r:-24deg; --c:var(--accent-primary);   --d:7s"></i>
+        <i class="gem" style="--x:18%; --y:58%; --s:20; --r:18deg;  --c:var(--accent-violet);    --d:9s"></i>
+        <i class="gem" style="--x:5%;  --y:78%; --s:26; --r:-8deg;  --c:var(--accent-primary);   --d:8s"></i>
+        <i class="gem hide-sm" style="--x:27%; --y:30%; --s:14; --r:30deg;  --c:var(--accent-primary);   --d:6s"></i>
+        <i class="gem" style="--x:88%; --y:10%; --s:34; --r:22deg;  --c:var(--accent-secondary); --d:8s"></i>
+        <i class="gem" style="--x:80%; --y:48%; --s:22; --r:-16deg; --c:var(--accent-violet);    --d:7s"></i>
+        <i class="gem" style="--x:93%; --y:70%; --s:28; --r:12deg;  --c:var(--accent-secondary); --d:10s"></i>
+        <i class="gem hide-sm" style="--x:72%; --y:26%; --s:14; --r:-30deg; --c:var(--accent-secondary); --d:6s"></i>
+        <i class="cube" style="--x:14%; --y:40%; --s:14; --r:20deg;  --c:var(--accent-primary);   --d:6s"></i>
+        <i class="cube" style="--x:30%; --y:80%; --s:10; --r:-12deg; --c:var(--accent-violet);    --d:8s"></i>
+        <i class="cube hide-sm" style="--x:23%; --y:10%; --s:10; --r:40deg;  --c:var(--accent-primary);   --d:7s"></i>
+        <i class="cube" style="--x:84%; --y:30%; --s:12; --r:-20deg; --c:var(--accent-secondary); --d:9s"></i>
+        <i class="cube" style="--x:68%; --y:84%; --s:14; --r:28deg;  --c:var(--accent-violet);    --d:7s"></i>
+        <i class="cube hide-sm" style="--x:76%; --y:6%;  --s:9;  --r:10deg;  --c:var(--accent-secondary); --d:6s"></i>
+      </div>
 
-      <div class="hero-inner">
-        <div class="hero-copy">
-          <p class="pill reveal"><span class="dot"></span> Invite-only · Free forever</p>
-          <h1 class="reveal d1">Just <span class="grad">between us.</span></h1>
-          <p class="lead reveal d2">
-            A calm, private messenger and circle feed for the people you actually know.
-            End-to-end encrypted. No ads. No algorithms. Nothing to buy.
-          </p>
-          <div class="cta reveal d3">
-            <a class="btn primary lg" href="#download">
-              <svg class="ic" width="18" height="18"><use href="#i-save"/></svg> Download the app
-            </a>
-            <a class="btn ghost lg" href="https://nous-space.vercel.app" rel="noopener">Open in browser</a>
-          </div>
-          <ul class="chips reveal d4">
-            <li><svg class="ic" width="15" height="15"><use href="#i-lock"/></svg> E2E encrypted</li>
-            <li><svg class="ic" width="15" height="15"><use href="#i-feed"/></svg> Chronological</li>
-            <li><svg class="ic" width="15" height="15"><use href="#i-phone"/></svg> Android · Windows · Web</li>
-          </ul>
+      <div class="hero-in">
+        <div class="logo-wrap reveal">
+          <div class="halo" aria-hidden="true"></div>
+          <img class="hero-logo logo-dark" src="assets/logo-dark.webp" alt="nous space" width="168" height="168" />
+          <img class="hero-logo logo-light" src="assets/logo-light.webp" alt="nous space" width="168" height="168" />
         </div>
+        <h1 class="reveal d1">Just <span class="grad">between us.</span></h1>
+        <p class="lead reveal d2">A small, private place for your people. 🌸<br />No ads, no algorithms, nobody watching.</p>
 
-        <!-- Phone mockup -->
-        <div class="stage reveal d2" aria-hidden="true">
-          <div class="phone">
-            <div class="notch"></div>
-            <div class="screen">
-              <div class="chat-head">
-                <div class="av ring">A</div>
-                <div><b>Aarav</b><small>online</small></div>
-                <svg class="ic head-ic" width="18" height="18"><use href="#i-lock"/></svg>
-              </div>
-              <div class="msgs">
-                <div class="b in">Reached home 🙂</div>
-                <div class="b out">Great! Dinner at 8?<span class="tick">✓✓</span></div>
-                <div class="b in loc">
-                  <div class="map"><i></i></div>
-                  <span>Shared location</span>
-                </div>
-                <div class="b out voice">
-                  <span class="play"></span>
-                  <span class="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
-                  <small>0:12</small>
-                </div>
-                <div class="b in typing"><i></i><i></i><i></i></div>
-              </div>
-              <div class="composer"><span>Message</span><div class="send"></div></div>
-            </div>
-          </div>
-          <div class="float f1"><svg class="ic" width="16" height="16"><use href="#i-lock"/></svg> Encrypted on your device</div>
-          <div class="float f2"><svg class="ic" width="16" height="16"><use href="#i-trash"/></svg> Delivered · deleted from server</div>
-          <div class="float f3"><span class="mini-ring"></span> 24-hour stories</div>
+        <div class="cta reveal d3">
+          <a class="btn primary" href="#download">Download 💎</a>
+          <a class="btn glass" href="https://nous-space.vercel.app" rel="noopener">Open in browser 🌐</a>
         </div>
+        <p class="tags reveal d4"><span>🔒 end-to-end encrypted</span><span>✨ free forever</span><span>💌 invite only</span></p>
       </div>
     </section>
 
-    <!-- Stats strip -->
-    <section class="strip" aria-label="At a glance">
-      <div class="strip-in">
-        <div class="reveal"><b>0</b><span>ads</span></div>
-        <div class="reveal d1"><b>0</b><span>algorithms</span></div>
-        <div class="reveal d2"><b>E2EE</b><span>by default</span></div>
-        <div class="reveal d3"><b>Free</b><span>no subscription</span></div>
-      </div>
-    </section>
-
-    <!-- Features -->
-    <section id="features" class="section">
-      <p class="kicker reveal">Features</p>
-      <h2 class="reveal">Calm on purpose.</h2>
-      <p class="sub reveal">Everything you need to stay close, nothing that fights for your attention.</p>
-
-      <div class="bento">
-        <article class="tile t-wide reveal">
-          <div class="t-ic"><svg class="ic" width="22" height="22"><use href="#i-lock"/></svg></div>
-          <h3>Encrypted before it leaves your phone</h3>
-          <p>Text, voice notes, photos and locations are encrypted on your device. The private key never leaves it, and not even the server can read a message.</p>
-          <div class="cipher" aria-hidden="true"><span>hello 👋</span><i>→</i><code>x9F•2kQ7a…Lm0=</code></div>
+    <!-- Three simple promises -->
+    <section class="section">
+      <div class="trio">
+        <article class="glass-card reveal">
+          <div class="em">🔒</div>
+          <h3>Locked, always</h3>
+          <p>Messages are encrypted on your phone. Only you and your friend hold the key.</p>
         </article>
-        <article class="tile reveal d1">
-          <div class="t-ic"><svg class="ic" width="22" height="22"><use href="#i-chat"/></svg></div>
-          <h3>DMs &amp; groups</h3>
-          <p>One-to-one or whole groups, with sends that feel instant.</p>
+        <article class="glass-card reveal d1">
+          <div class="em">🌿</div>
+          <h3>Calm by design</h3>
+          <p>Everything in the order it happened. No feeds to chase, no numbers to compare.</p>
         </article>
-        <article class="tile reveal">
-          <div class="t-ic"><svg class="ic" width="22" height="22"><use href="#i-story"/></svg></div>
-          <h3>24-hour stories</h3>
-          <p>Share a moment for a day. Strictly chronological, with replies.</p>
-        </article>
-        <article class="tile reveal d1">
-          <div class="t-ic"><svg class="ic" width="22" height="22"><use href="#i-feed"/></svg></div>
-          <h3>Circle feed</h3>
-          <p>Posts in the order they were made. Likes by name, no counters.</p>
-        </article>
-        <article class="tile reveal d2">
-          <div class="t-ic"><svg class="ic" width="22" height="22"><use href="#i-pin"/></svg></div>
-          <h3>App &amp; chat lock</h3>
-          <p>PIN or pattern lock for the app or single chats, kept only on your device.</p>
-        </article>
-        <article class="tile t-wide reveal">
-          <div class="t-ic"><svg class="ic" width="22" height="22"><use href="#i-moon"/></svg></div>
-          <h3>Midnight Bloom &amp; Daylight Bloom</h3>
-          <p>A pure OLED-black dark theme and a deepened light one. Follows your device, or your choice.</p>
-          <div class="swatches" aria-hidden="true"><i style="--c:var(--accent-primary)"></i><i style="--c:var(--accent-violet)"></i><i style="--c:var(--accent-secondary)"></i></div>
-        </article>
-        <article class="tile reveal d1">
-          <div class="t-ic"><svg class="ic" width="22" height="22"><use href="#i-cloud"/></svg></div>
-          <h3>Backup &amp; restore</h3>
-          <p>Switch phones with a password-protected backup file.</p>
-        </article>
-        <article class="tile reveal d2">
-          <div class="t-ic"><svg class="ic" width="22" height="22"><use href="#i-free"/></svg></div>
-          <h3>Free, no ads</h3>
-          <p>No subscriptions, no tracking, no ranking. Built to stay free.</p>
+        <article class="glass-card reveal d2">
+          <div class="em">💎</div>
+          <h3>Yours alone</h3>
+          <p>Chats live on your device. The server never keeps your history.</p>
         </article>
       </div>
-    </section>
-
-    <!-- Privacy -->
-    <section id="privacy" class="section alt">
-      <p class="kicker reveal">Privacy</p>
-      <h2 class="reveal">Your history lives on your device.</h2>
-      <p class="sub reveal">The server is only a post office. It never keeps your messages.</p>
-
-      <div class="flow">
-        <div class="node reveal">
-          <div class="n-ic"><svg class="ic" width="26" height="26"><use href="#i-phone"/></svg></div>
-          <b>Your phone</b><span>Encrypts the message with keys that never leave it.</span>
-        </div>
-        <div class="wire reveal d1" aria-hidden="true"><i></i></div>
-        <div class="node reveal d1">
-          <div class="n-ic dim"><svg class="ic" width="26" height="26"><use href="#i-cloud"/></svg></div>
-          <b>Temporary relay</b><span>Holds only ciphertext, and only if they're offline.</span>
-        </div>
-        <div class="wire reveal d2" aria-hidden="true"><i></i></div>
-        <div class="node reveal d2">
-          <div class="n-ic"><svg class="ic" width="26" height="26"><use href="#i-phone"/></svg></div>
-          <b>Their phone</b><span>Decrypts and saves it locally. The relay copy is deleted.</span>
-        </div>
-      </div>
-
-      <p class="fine reveal">Stories and feed posts are shared with your circle but are not end-to-end encrypted, and their media links are public-by-link. Keep private things in chats.</p>
+      <p class="say reveal">say it your way &nbsp;💬 &nbsp;🎙️ &nbsp;📸 &nbsp;📍 &nbsp;✨</p>
     </section>
 
     <!-- Download -->
     <section id="download" class="section">
-      <p class="kicker reveal">Download</p>
-      <h2 class="reveal">Get nous space.</h2>
-      <p class="sub reveal">Pick your device. Every version connects to the same circle.</p>
+      <h2 class="reveal">Take it with you ✨</h2>
+      <p class="sub reveal">One circle, every device.</p>
 
       <div class="cards">
-        <article class="card reveal" data-platform="android">
-          <span class="badge">Recommended for you</span>
-          <div class="card-ic"><svg class="ic" width="30" height="30"><use href="#i-android"/></svg></div>
+        <article class="dl reveal" data-platform="android">
+          <span class="badge">for you 💜</span>
+          <div class="em big">📱</div>
           <h3>Android</h3>
-          <p>Signed APK with message alerts, app lock, voice notes and locations.</p>
-          <a class="btn primary block" id="dl-apk" href="https://github.com/Crazy-Rohit/nous-space-site/releases/latest/download/nous-space.apk" download>Download APK <small>· 2.5 MB</small></a>
-          <p class="meta">Android 7.0 or newer</p>
+          <p class="meta">APK · 2.5 MB · Android 7+</p>
+          <a class="btn primary block" id="dl-apk" href="https://github.com/Crazy-Rohit/nous-space-site/releases/latest/download/nous-space.apk" download>Download APK</a>
+          <p class="how">Open it, allow “install unknown apps”, done.</p>
         </article>
 
-        <article class="card reveal d1" data-platform="windows">
-          <span class="badge">Recommended for you</span>
-          <div class="card-ic"><svg class="ic" width="30" height="30"><use href="#i-win"/></svg></div>
+        <article class="dl reveal d1" data-platform="windows">
+          <span class="badge">for you 💜</span>
+          <div class="em big">💻</div>
           <h3>Windows</h3>
-          <p>Desktop app in its own window. Updates itself whenever the site updates.</p>
-          <a class="btn primary block" id="dl-exe" href="https://github.com/Crazy-Rohit/nous-space-site/releases/latest/download/nous-space-setup.exe" download>Download for Windows <small>· 116 MB</small></a>
-          <p class="meta">Windows 10 or 11, 64-bit</p>
+          <p class="meta">Installer · 116 MB · Win 10/11</p>
+          <a class="btn primary block" id="dl-exe" href="https://github.com/Crazy-Rohit/nous-space-site/releases/latest/download/nous-space-setup.exe" download>Download for Windows</a>
+          <p class="how">If SmartScreen warns: More info → Run anyway.</p>
         </article>
 
-        <article class="card reveal d2" data-platform="web">
-          <span class="badge">Recommended for you</span>
-          <div class="card-ic"><svg class="ic" width="30" height="30"><use href="#i-globe"/></svg></div>
+        <article class="dl reveal d2" data-platform="web">
+          <span class="badge">for you 💜</span>
+          <div class="em big">🌐</div>
           <h3>Web &amp; iPhone</h3>
-          <p>Nothing to download. Install it from the browser, about 0 MB, with alerts too.</p>
+          <p class="meta">Nothing to download</p>
           <a class="btn primary block" href="https://nous-space.vercel.app" rel="noopener">Open nous space</a>
-          <p class="meta">iPhone: Safari → Share → Add to Home Screen</p>
+          <p class="how">iPhone: Safari → Share → Add to Home Screen.</p>
         </article>
       </div>
       <p class="detected" id="detected" hidden></p>
-
-      <!-- Install steps -->
-      <div class="install reveal">
-        <div class="seg" role="tablist" aria-label="Install steps">
-          <button role="tab" aria-selected="true" data-tab="android">Android</button>
-          <button role="tab" aria-selected="false" data-tab="windows">Windows</button>
-          <button role="tab" aria-selected="false" data-tab="iphone">iPhone</button>
-        </div>
-        <ol class="isteps" data-panel="android">
-          <li><b>Download</b> the APK above.</li>
-          <li><b>Open it</b> and allow “Install unknown apps” when Android asks.</li>
-          <li><b>Tap Install</b>, then sign in with your invite.</li>
-        </ol>
-        <ol class="isteps" data-panel="windows" hidden>
-          <li><b>Download</b> and run <i>nous-space-setup.exe</i>.</li>
-          <li>If SmartScreen warns, click <b>More info → Run anyway</b>.</li>
-          <li><b>Open nous space</b> from the Start menu.</li>
-        </ol>
-        <ol class="isteps" data-panel="iphone" hidden>
-          <li>Open the web app in <b>Safari</b>.</li>
-          <li>Tap <b>Share → Add to Home Screen</b>.</li>
-          <li>Always <b>open it from that icon</b>. Alerts need iOS 16.4+.</li>
-        </ol>
-      </div>
     </section>
 
-    <!-- Help -->
-    <section id="help" class="section">
-      <p class="kicker reveal">Help</p>
-      <h2 class="reveal">Questions, answered.</h2>
+    <!-- FAQ -->
+    <section class="section narrow">
+      <h2 class="reveal">Good to know 🤍</h2>
       <div class="faq">
-        <details class="reveal" open>
-          <summary>How do I get an account?</summary>
-          <p>nous space is invite-only. Ask a member of your circle to invite you, then sign in with a password, a 6-digit email code, or Google.</p>
+        <details class="reveal">
+          <summary>💌 How do I join?</summary>
+          <p>nous space is invite-only. Ask someone in the circle to invite you, then sign in with a password, a 6-digit email code or Google.</p>
         </details>
         <details class="reveal">
-          <summary>How do I install the Android APK?</summary>
-          <p>Download <b>nous-space.apk</b>, open it, and allow “Install unknown apps” for your browser or file manager. Then tap Install. The app is signed with a permanent key, so future updates install over it without losing your chats.</p>
+          <summary>📲 Can I use two devices?</summary>
+          <p>One device is active per person, because each install has its own key. To move your history, use <b>Backup → Restore</b> in Settings.</p>
         </details>
         <details class="reveal">
-          <summary>Windows says “Windows protected your PC”.</summary>
-          <p>The installer isn't signed with a paid code-signing certificate, so SmartScreen warns about it. Click <b>More info → Run anyway</b>.</p>
+          <summary>🪫 What if I lose my phone?</summary>
+          <p>Chats are stored only on your devices, so keep a backup file. Without one, nobody can recover them, not even us.</p>
         </details>
-        <details class="reveal">
-          <summary>Can I use it on two devices?</summary>
-          <p>One device is active per person. Each install has its own encryption key; signing in somewhere new makes that device the active one, and older devices can't read new messages. To move your history, use <b>Backup → Restore</b> in Settings.</p>
-        </details>
-        <details class="reveal">
-          <summary>What if I lose my phone?</summary>
-          <p>Messages are stored only on your devices, so keep a backup file. Without one, history on a lost phone can't be recovered by anyone, including us.</p>
-        </details>
-        <details class="reveal">
-          <summary>Does it work on iPhone?</summary>
-          <p>Yes, as an installed web app. Open the site in Safari, tap Share → Add to Home Screen, and always open it from that icon. Alerts need iOS 16.4 or newer.</p>
-        </details>
-      </div>
-    </section>
-
-    <!-- Final CTA -->
-    <section class="final">
-      <div class="final-in reveal">
-        <h2>Ready when your circle is.</h2>
-        <p>Get nous space and keep the conversation just between us.</p>
-        <a class="btn light lg" href="#download">Download now</a>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <div class="brand small">
-      <img class="logo logo-dark" src="assets/logo-dark.webp" alt="" width="24" height="24" />
-      <img class="logo logo-light" src="assets/logo-light.webp" alt="" width="24" height="24" />
-      <span>nous space</span>
-    </div>
-    <p>Just between us.</p>
-    <p class="fine">© <span id="year">2026</span> nous space. Made for a small circle.</p>
+    <img class="logo logo-dark" src="assets/logo-dark.webp" alt="" width="36" height="36" />
+    <img class="logo logo-light" src="assets/logo-light.webp" alt="" width="36" height="36" />
+    <p>Made with 💜 for a small circle.</p>
+    <p class="fine">© <span id="year">2026</span> nous space · Just between us.</p>
   </footer>
 
   <script src="script.js"></script>
