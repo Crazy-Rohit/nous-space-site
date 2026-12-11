@@ -1,6 +1,7 @@
 (function () {
   var root = document.documentElement;
   var fav = document.getElementById("favicon");
+  var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   function syncFavicon() {
     if (fav) fav.href = "assets/favicon-" + root.getAttribute("data-theme") + ".png";
@@ -31,6 +32,35 @@
     items.forEach(function (el) { el.classList.add("in"); });
   }
 
+  // Hero motion: crystals react to the cursor and scroll; logo tilts; a soft light follows the pointer.
+  var hero = document.getElementById("hero");
+  if (hero && !reduce) {
+    hero.addEventListener("pointermove", function (e) {
+      var r = hero.getBoundingClientRect();
+      var nx = (e.clientX - r.left) / r.width;
+      var ny = (e.clientY - r.top) / r.height;
+      hero.style.setProperty("--px", (nx - 0.5) * 2);
+      hero.style.setProperty("--py", (ny - 0.5) * 2);
+      hero.style.setProperty("--tx", (nx - 0.5) * 2);
+      hero.style.setProperty("--ty", (ny - 0.5) * 2);
+      hero.style.setProperty("--mx", e.clientX - r.left + "px");
+      hero.style.setProperty("--my", e.clientY - r.top + "px");
+    });
+    hero.addEventListener("pointerleave", function () {
+      ["--px", "--py", "--tx", "--ty"].forEach(function (p) { hero.style.setProperty(p, 0); });
+    });
+
+    var ticking = false;
+    window.addEventListener("scroll", function () {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(function () {
+        hero.style.setProperty("--sy", Math.min(window.scrollY, 900));
+        ticking = false;
+      });
+    }, { passive: true });
+  }
+
   // Highlight the download card that matches the visitor's device.
   var ua = navigator.userAgent || "";
   var platform = "web", label = null;
@@ -42,7 +72,7 @@
   if (card) card.classList.add("recommended");
   var msg = document.getElementById("detected");
   if (msg && label) {
-    msg.textContent = "Looks like you're on " + label + " ✨ we've picked the best one for you.";
+    msg.textContent = "Looks like you're on " + label + ". We've picked the best one for you.";
     msg.hidden = false;
   }
 })();
