@@ -18,14 +18,16 @@ Static product page (plain HTML/CSS/JS, no build step) for downloading nous spac
 
 ## Host the installers (GitHub Releases)
 
-The `.exe` is ~116 MB, over GitHub's 100 MB file limit, so installers are **not** committed. Attach them to a Release instead:
+The Android APK (~2.5 MB) is committed at `downloads/nous-space.apk` and served by the site itself. Replace that file for each new APK build.
+
+The `.exe` is ~116 MB, over GitHub's 100 MB file limit, so it is **not** committed. Attach it to a Release instead:
 
 1. Repo → **Releases → Draft a new release**, tag e.g. `v0.1.0`.
-2. Upload `nous-space.apk` and `nous-space-setup.exe` from the app repo's `dist/` (keep these exact file names).
+2. Upload `nous-space-setup.exe` from the app repo's `dist/` (keep this exact file name).
 3. Publish. The page's buttons point to `releases/latest/download/<file>`, so every new release is picked up automatically with no page edit.
 
 ## Changing the repo name / owner
 
-The two download URLs in `index.html` (`id="dl-apk"`, `id="dl-exe"`) use `Crazy-Rohit/nous-space-site`. Update them if you name the repo differently. Also update the file sizes shown on the buttons when you ship new builds.
+The `.exe` download URL in `index.html` (`id="dl-exe"`) uses `Crazy-Rohit/nous-space-site`. Update them if you name the repo differently. Also update the file sizes shown on the buttons when you ship new builds.
 
 The web-app link points to `https://nous-space.vercel.app`.
