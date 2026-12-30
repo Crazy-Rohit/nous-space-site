@@ -18,7 +18,7 @@ Static product page (plain HTML/CSS/JS, no build step) for downloading nous spac
 
 ## Host the installers (GitHub Releases)
 
-The Android APK (~2.5 MB) is committed at `downloads/nous-space.apk` and served by the site itself. Replace that file for each new APK build.
+The Android APK (~3 MB) is committed at `downloads/nous-space.apk` and served by the site itself. Replace that file for each new APK build.
 
 The `.exe` is ~116 MB, over GitHub's 100 MB file limit, so it is **not** committed. Attach it to a Release instead:
 
